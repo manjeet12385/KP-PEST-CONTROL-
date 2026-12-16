@@ -2,7 +2,7 @@
 const locations = {
     "ambala-cantt": {
         name: "Ambala Cantt",
-        title: "Professional Pest Control Services in Ambala Cantt",
+        title: "pest cantrol in ambala , Professional Pest Control Services in Ambala Cantt",
         intro: "Looking for reliable pest control services in Ambala Cantt? KP Pest Control provides top-rated pest management solutions for homes, offices, shops, and commercial spaces.",
         description: "Our pest control services in Ambala Cantt focus on rapid pest elimination using safe and effective treatment methods. Whether you are dealing with termites, cockroaches, bed bugs, mosquitoes, or rodents, our certified technicians are ready to help.",
         area: "Ambala Cantt"
